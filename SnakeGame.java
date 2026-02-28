@@ -64,11 +64,11 @@ public void paint(Graphics g){
 }
 
 public void draw(Graphics g){
-    //grid
+    /*grid
     for(int i=0;i<boardwidth/tile_size;i++){
         g.drawLine(i*tile_size,0,i*tile_size,boardheight);
         g.drawLine(0,i*tile_size,boardwidth,i*tile_size);
-    }
+    }*/
 
 
 
@@ -200,6 +200,7 @@ public void actionPerformed(ActionEvent e) {
     public void keyTyped(KeyEvent e) {}
     @Override
     public void keyReleased(KeyEvent e) {}
+
 
 
 }
